@@ -1,34 +1,93 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Homepage</title>
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lotus Hotel</title>
+  <link rel="stylesheet" href="styles.css" />
 </head>
-<body>
-    <nav>
-        <ul class="navbar">
-            <li><a href="index.html">Homepage</a></li>
-            <li><a href="hotel1.html">Hotel 1</a></li>
-            <li><a href="hotel2.html">Hotel 2</a></li>
-            <li><a href="hotel3.html">Hotel 3</a></li>
-            <li><a href="hotel4.html">Hotel 4</a></li>
-        </ul>
-    </nav>
-    <h1>Lotus Hotel</h1>
-    <p>Location: 86-88, 34th Street, Binh Tan District, Ho Chi Minh City</p>
-    <img src="images/NationalGeographic_2572187_16x9.avif" width="200" height="100">
 
-</body>
-<footer>
+<body>
+  <!-- Navigation -->
+  <nav>
+    <ul class="navbar">
+      <li><a href="index.html">Homepage</a></li>
+      <li><a href="hotel1.html">Hotel 1</a></li>
+      <li><a href="hotel2.html">Hotel 2</a></li>
+      <li><a href="hotel3.html">Hotel 3</a></li>
+      <li><a href="hotel4.html">Hotel 4</a></li>
+    </ul>
+  </nav>
+
+  <!-- Main Content -->
+    <main>
+        <section class="intro">
+            <h1>Welcome to Lotus Hotel</h1>
+            <p>10 years of operation since 2015 and continuing</p>
+        </section>
+
+        <section class="hotel-list">
+            <h2>Our Locations</h2>
+
+            <details>
+            <summary>Lotus Hotel 1</summary>
+            <p>📍 Address: 86-88, 34th Street, Binh Tri Dong B Section, Binh Tan District, Ho Chi Minh City</p>
+            </details>
+
+            <details>
+            <summary>Lotus Hotel 2</summary>
+            <p>📍 Address: 135-137, 13B Street, Binh Tri Dong B Section, Binh Tan District, Ho Chi Minh City</p>
+            </details>
+
+            <details>
+            <summary>Lotus Hotel 3</summary>
+            <p>📍 Address: 373, Vanh Dai Trong, Binh Tri Dong B Section, Binh Tan District, Ho Chi Minh City</p>
+            </details>
+
+            <details>
+            <summary>Lotus Hotel 5</summary>
+            <p>📍 Address: 5 Le Van Quy Street, An Hai Bac Section, Son Tra District, Da Nang City</p>
+            </details>
+        </section>
+
+        <!-- Image Slider -->
+        <div class="slider">
+            <div class="slides">
+                <img src="images/Lotus1_Front.jpg" alt="Hotel view 1" />
+                <img src="images/Lotus2_Front.jpg" alt="Hotel view 2" />
+                <img src="images/Lotus3_Front.jpg" height="750" alt="Hotel view 3" />
+                <img src="images/Lotus5_Front_2.jpg" alt="Hotel view 5" />
+            </div>
+        </div>
+
+        <!-- Bottom Controls -->
+        <div class="controls">
+            <button class="prev">&#10094;</button>
+            <div class="dots">
+                <span class="dot" data-index="0"></span>
+                <span class="dot" data-index="1"></span>
+                <span class="dot" data-index="2"></span>
+                <span class="dot" data-index="3"></span>
+            </div>
+            <button class="next">&#10095;</button>
+        </div>
+    </main>
+
+  <!-- Footer -->
+  <footer>
     <div class="footer-links">
-        <p><a href="tel:+840902666060">Call us at: +84 090 266 6060</a></p>
-        <p><a href="https://www.google.com/maps/place/06+L%C3%AA+V%C4%83n+Qu%C3%BD,+An+H%E1%BA%A3i+B%E1%BA%AFc,+S%C6%A1n+Tr%C3%A0,+%C4%90%C3%A0+N%E1%BA%B5ng+35000,+Vietnam/@16.0719305,108.2360511,17z/data=!3m1!4b1!4m6!3m5!1s0x3142178791bacd91:0x81c9b465e09926b6!8m2!3d16.0719305!4d108.2386314!16s%2Fg%2F11tx_v4p1h?entry=ttu&g_ep=EgoyMDI1MDkyNC4wIKXMDSoASAFQAw%3D%3D">Find us on Google Maps</a></p>
-        <p><a href="https://zalo.me/0942666060" target="_blank">Chat with me on Zalo</a></p>
-        <p><a href="mailto:dophat06122010@gmail.com">Our email</a></p>
-        <p><a href="https://www.facebook.com/tan.binh.50159836">Find us on Facebook</a></p>
-        <p><a href="sms:+840901666060">Send us a message</a></p>
+      <button onclick="location.href='tel:+840942666060'">📞 Call Us</button>
+      <button onclick="location.href='mailto:dophat06122010@gmail.com'">✉️ Email</button>
+      <button onclick="location.href='https://zalo.me/0942666060'" target="_blank">💬 Zalo</button>
+      <button onclick="location.href='https://www.facebook.com/tan.binh.50159836'">📘 Facebook</button>
+      <button onclick="location.href='https://maps.app.goo.gl/bSVfhiY5bpQQ7Cyw9'" target="_blank">📍 Lotus 1</button>
+      <button onclick="location.href='https://maps.app.goo.gl/zJDVCSaHb5dHKaeS8'" target="_blank">📍 Lotus 2</button>
+      <button onclick="location.href='https://maps.app.goo.gl/p4MaF1wn1kDShCaA7'" target="_blank">📍 Lotus 3</button>
+      <button onclick="location.href='https://maps.app.goo.gl/t1X8bPG1Er57DSiKA'" target="_blank">📍 Lotus 5</button>
     </div>
-</footer>
+    <p>&copy; 2025 Lotus Hotel</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
 </html>

@@ -72,6 +72,11 @@ button:hover {
 }
 
 /* Navbar */
+nav {
+  background-color: #007b7f;
+  padding: 1em;
+}
+
 .navbar {
   list-style: none;
   display: flex;
@@ -142,4 +147,171 @@ button:hover {
   margin-top: 15px;
   width: 200px;
   height: 200px;
+}
+
+/* Slider Container */
+.slider {
+  position: relative;
+  width: 80%;
+  max-width: 600px;
+  margin: 20px auto;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #000; /* to frame images cleanly */
+}
+
+/* Hide all images except active */
+.slides img {
+  width: 100%;
+  display: none;
+}
+
+.slides img.active {
+  display: block;
+}
+
+/* Control Section (bottom) */
+.controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  padding: 10px 0;
+  background-color: #111;
+}
+
+/* Arrows */
+.prev,
+.next {
+  background-color: rgba(255, 255, 255, 0.15);
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 50%;
+  font-size: 18px;
+}
+
+.prev:hover,
+.next:hover {
+  background-color: rgba(255, 255, 255, 0.35);
+}
+
+/* Dots */
+.dots {
+  display: flex;
+  gap: 8px;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  background-color: #666;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.dot.active {
+  background-color: #00bfa6;
+}
+
+/* Footer */
+footer {
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 1.5em 0;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 1em;
+}
+
+.footer-links button {
+  background-color: #007b7f;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.footer-links button:hover {
+  background-color: #00a5a7;
+}
+
+/* Intro section */
+.intro {
+  text-align: center;
+  margin-bottom: 2em;
+}
+
+.intro h1 {
+  font-size: 2.2em;
+  color: #007b7f;
+  margin-bottom: 0.3em;
+}
+
+.intro p {
+  font-size: 1.1em;
+  color: #555;
+}
+
+/* Hotel list section */
+.hotel-list {
+  width: 80%;
+  max-width: 600px;
+  margin: 0 auto 2em auto;
+}
+
+.hotel-list h2 {
+  text-align: center;
+  color: #007b7f;
+  margin-bottom: 1em;
+}
+
+details {
+  background-color: #f2f2f2;
+  border-radius: 8px;
+  margin: 10px 0;
+  padding: 10px 15px;
+  transition: background-color 0.3s ease;
+}
+
+details:hover {
+  background-color: #e7f7f6;
+}
+
+summary {
+  font-weight: 600;
+  font-size: 1.1em;
+  cursor: pointer;
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
+
+summary::after {
+  content: " ▾";
+  color: #007b7f;
+  font-size: 0.9em;
+}
+
+details[open] summary::after {
+  content: " ▴";
+}
+
+details p {
+  margin-top: 0.5em;
+  color: #444;
+  font-size: 0.95em;
+}
+details p:hover {
+  color: #007b7f;
 }
